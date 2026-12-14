@@ -79,6 +79,18 @@ const driveCollections = {
       [
         "assets/drive/sonar-24.w2000.webp",
         "Book excerpt layout for สะใภ้ข้ามภพ."
+      ],
+      [
+        "assets/drive/sonar-136.w2000.webp",
+        "New books announcement."
+      ],
+      [
+        "assets/drive/sonar-137.w2000.webp",
+        "The Phantom of the Opera audiobook."
+      ],
+      [
+        "assets/drive/sonar-138.w2000.webp",
+        "Halloween book feature."
       ]
     ]
   },
@@ -108,6 +120,18 @@ const driveCollections = {
       [
         "assets/drive/sonar-26.w2000.webp",
         "Reasons to try listening to an audiobook."
+      ],
+      [
+        "assets/drive/sonar-139.w2000.webp",
+        "Before and after discovering audiobooks."
+      ],
+      [
+        "assets/drive/sonar-140.w2000.webp",
+        "Audiobooks for a rushed morning."
+      ],
+      [
+        "assets/drive/sonar-141.w2000.webp",
+        "How fast the audiobook market is growing."
       ]
     ]
   },
@@ -142,6 +166,14 @@ const driveCollections = {
       [
         "assets/drive/sonar-27.w2000.webp",
         "Monthly subscription banner."
+      ],
+      [
+        "assets/drive/sonar-142.w2000.webp",
+        "Try before you decide banner."
+      ],
+      [
+        "assets/drive/sonar-143.w2000.webp",
+        "Monthly membership banner."
       ]
     ]
   },
@@ -375,6 +407,180 @@ const driveCollections = {
       [
         "assets/drive/merick-57.w2000.webp",
         "Pigment and colour-sample photography · 10."
+      ]
+    ]
+  },
+  "sonarevents": {
+    "title": "Sonar Audiobooks · Events & booths",
+    "items": [
+      [
+        "assets/drive/sonar-100.w2000.webp",
+        "SX2026 booth announcement."
+      ],
+      [
+        "assets/drive/sonar-101.w2000.webp",
+        "Dinosaur Museums Camp booth announcement."
+      ],
+      [
+        "assets/drive/sonar-102.w2000.webp",
+        "Roll-up banner, 60 × 160 cm."
+      ],
+      [
+        "assets/drive/sonar-103.w2000.webp",
+        "Track B Showcase schedule announcement."
+      ],
+      [
+        "assets/drive/sonar-104.w2000.webp",
+        "Booth QR poster for Dinosaur Museums Camp."
+      ],
+      [
+        "assets/drive/sonar-105.w2000.webp",
+        "App download QR poster."
+      ]
+    ]
+  },
+  "sonartales": {
+    "title": "Sonar Audiobooks · Classic tales catalog",
+    "items": [
+      [
+        "assets/drive/sonar-106.w2000.webp",
+        "Classic tales set: cover."
+      ],
+      [
+        "assets/drive/sonar-107.w2000.webp",
+        "Category 1: folk tales from around the world."
+      ],
+      [
+        "assets/drive/sonar-108.w2000.webp",
+        "Category 2: classic fairy tales."
+      ],
+      [
+        "assets/drive/sonar-109.w2000.webp",
+        "Category 3: classic children’s literature."
+      ],
+      [
+        "assets/drive/sonar-110.w2000.webp",
+        "Classic tales set: closing card."
+      ],
+      [
+        "assets/drive/sonar-111.w2000.webp",
+        "Catalog page 1."
+      ],
+      [
+        "assets/drive/sonar-112.w2000.webp",
+        "Catalog page 2."
+      ],
+      [
+        "assets/drive/sonar-113.w2000.webp",
+        "Catalog page 3."
+      ],
+      [
+        "assets/drive/sonar-114.w2000.webp",
+        "Catalog page 4."
+      ]
+    ]
+  },
+  "sonarmood": {
+    "title": "Sonar Audiobooks · Listening moods",
+    "items": [
+      [
+        "assets/drive/sonar-115.w2000.webp",
+        "Stuck in traffic, living in a novel."
+      ],
+      [
+        "assets/drive/sonar-116.w2000.webp",
+        "Sonar is on, leave a message."
+      ],
+      [
+        "assets/drive/sonar-117.w2000.webp",
+        "Waiting for the confession scene."
+      ],
+      [
+        "assets/drive/sonar-118.w2000.webp",
+        "Calm outside, not so calm inside."
+      ],
+      [
+        "assets/drive/sonar-119.w2000.webp",
+        "Letting go of everything except the next episode."
+      ]
+    ]
+  },
+  "sonarstory": {
+    "title": "Sonar Audiobooks · Story-style post",
+    "items": [
+      [
+        "assets/drive/sonar-120.w2000.webp",
+        "Slide 1."
+      ],
+      [
+        "assets/drive/sonar-121.w2000.webp",
+        "Slide 2."
+      ],
+      [
+        "assets/drive/sonar-122.w2000.webp",
+        "Slide 3."
+      ],
+      [
+        "assets/drive/sonar-123.w2000.webp",
+        "Slide 4."
+      ],
+      [
+        "assets/drive/sonar-124.w2000.webp",
+        "Slide 5: the monthly plan."
+      ]
+    ]
+  },
+  "sonarmascot": {
+    "title": "Sonar Audiobooks · Mascot artwork",
+    "items": [
+      [
+        "assets/drive/sonar-125.w2000.webp",
+        "Waving mascot."
+      ],
+      [
+        "assets/drive/sonar-126.w2000.webp",
+        "A workday with headphones."
+      ],
+      [
+        "assets/drive/sonar-127.w2000.webp",
+        "Picking a book at a red light."
+      ],
+      [
+        "assets/drive/sonar-128.w2000.webp",
+        "Listening while cleaning."
+      ],
+      [
+        "assets/drive/sonar-129.w2000.webp",
+        "Listening at a picnic."
+      ],
+      [
+        "assets/drive/sonar-130.w2000.webp",
+        "Pointing to the download button."
+      ],
+      [
+        "assets/drive/sonar-131.w2000.webp",
+        "Showing the app store page."
+      ],
+      [
+        "assets/drive/sonar-132.w2000.webp",
+        "Mascot with a heart."
+      ]
+    ]
+  },
+  "sonarrecruit": {
+    "title": "Sonar Audiobooks · Intern recruitment",
+    "items": [
+      [
+        "assets/drive/sonar-133.w2000.webp",
+        "Content Creator Intern: role details."
+      ],
+      [
+        "assets/drive/sonar-134.w2000.webp",
+        "Recruitment post in Thai."
+      ],
+      [
+        "assets/drive/sonar-135.w2000.webp",
+        "Recruitment post in English."
       ]
     ]
   }
