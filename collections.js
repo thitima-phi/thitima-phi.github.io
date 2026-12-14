@@ -571,16 +571,8 @@ const driveCollections = {
     "title": "Sonar Audiobooks · Intern recruitment",
     "items": [
       [
-        "assets/drive/sonar-133.w2000.webp",
-        "Content Creator Intern: role details."
-      ],
-      [
-        "assets/drive/sonar-134.w2000.webp",
-        "Recruitment post in Thai."
-      ],
-      [
         "assets/drive/sonar-135.w2000.webp",
-        "Recruitment post in English."
+        "Content Creator Intern recruitment post."
       ]
     ]
   }
